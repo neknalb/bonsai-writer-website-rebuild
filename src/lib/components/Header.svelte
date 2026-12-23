@@ -2,6 +2,7 @@
 
 <script lang="ts">
 	import { goto } from '$app/navigation'
+	import { resolve } from '$app/paths'
 	import { page } from '$app/state'
 	import logo from '$lib/images/logo.png'
 	const route = $derived(page.route)
@@ -13,12 +14,12 @@
 		<button
 			class={['btn hover:preset-tonal', route.id === '/' ? 'underline' : '']}
 			type="button"
-			onclick={() => goto('/')}>Home</button
+			onclick={() => goto(resolve('/'))}>Home</button
 		>
 		<button
 			class={['btn hover:preset-tonal', route.id === '/whats-new' ? 'underline' : '']}
 			type="button"
-			onclick={() => goto('/whats-new')}>What's new</button
+			onclick={() => goto(resolve('/whats-new'))}>What's new</button
 		>
 	</nav>
 </header>

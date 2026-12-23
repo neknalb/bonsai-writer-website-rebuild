@@ -33,7 +33,7 @@ export default ts.config(
 		name: 'Specials for JS and TS files',
 		languageOptions: {
 			parserOptions: {
-				projectService: true,
+				// projectService: true,
 				project: './tsconfig.json',
 			},
 		},
